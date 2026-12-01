@@ -1,0 +1,56 @@
+# Restricted dataset and generated research artifacts
+/data/
+/experiments/
+/logs/
+/tools/
+/EEG-MoCE/
+**/__pycache__/
+*.py[cod]
+*.log
+*.mat
+*.wav
+*.mp4
+*.dat
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+predictions.csv
+mode_A.csv
+mode_B.csv
+trial_comparison.csv
+paired_subject_metrics.csv
+
+# Local runtimes and credentials
+/.env
+/.env.*
+/.envs/
+/.venv*/
+/.aws/
+/.codex/
+/.agents/
+*.curl
+*.pem
+*.key
+*.token
+
+# Local working files from the pilots
+/analyses/eav_vision_5fps/pilot_v*/
+/analyses/eav_vision_5fps/five_class_v*/
+/analyses/eav_checkpoint_reset/results/
+/analyses/eav_released_code_v1/final/
+/analyses/eav_released_code_v1/test_folds_*/
+
+# Track only hand-reviewed audit code under the audit tree
+/reports/audit/**/*
+!/reports/audit/**/
+!/reports/audit/released_code_baseline_v1_monitor/audit.py
+!/reports/audit/controlled_5fps_full_v1_monitor/audit.py
+
+# LaTeX intermediate files
+*.aux
+*.out
+*.toc
+*.synctex.gz
