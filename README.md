@@ -4,7 +4,7 @@
 
 This project independently reproduces the EAV experiment from Zhou et al. (ICML 2026) using the authors’ released EEG-MoCE implementation. We trained two conditions on the same **42 participants and 4,200 speaking trials** using **ten subject-disjoint folds per condition**. All 20 training folds passed independent audit. The study covers the EAV result in Table 4. The paper’s ISRUC and Cognitive experiments are outside its scope. [Paper and appendices](https://proceedings.mlr.press/v306/zhou26w.html)
 
-[Final research report (PDF)](analyses/eav_paper_protocol/FINAL_EAV_REPORT.pdf) · [Reproduction guide](docs/REPRODUCE.md) · [Audited results](results/eav_vision_paired_summary.json)
+[Final research report (PDF)](analyses/eav_paper_protocol/FINAL_EAV_REPORT.pdf) · [Reproduction guide](docs/REPRODUCE.md) · [Checkpoint inference](docs/INFERENCE.md) · [Audited results](results/eav_vision_paired_summary.json)
 
 ## Results
 
